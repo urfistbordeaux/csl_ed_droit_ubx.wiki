@@ -11,7 +11,7 @@
 
 # Signaler des erreurs ou soumettre des demandes d'amélioration
 
-:keyboard: : Authentifiez-vous sur GitHub. [Créer un compte GitHub](https://github.com/join?)
+:keyboard: Authentifiez-vous sur GitHub. [Créez votre compte GitHub](https://github.com/join?)
 
 :+1:  Toutes les remarques doivent être signalées par le biais d'une _issue_ : vérifiez [dans la liste des _issues_ existantes](https://github.com/fflamerie/csl_ed_droit_ubx/issues) que ce que vous souhaitez signaler ne l'a pas déjà été ; si l'_issue_ existe, ajoutez un commentaire.
  
