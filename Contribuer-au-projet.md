@@ -1,5 +1,5 @@
 # Tester le style
-:inbox_tray: Téléchargez le fichier .csl accessible ici : [style CSL ED droit UB](https://github.com/fflamerie/csl_ed_droit_ubx/blob/master/ed_droit_ubx.csl). 
+:inbox_tray: Téléchargez le fichier `.csl` accessible ici : [style ED droit v.0](https://github.com/fflamerie/csl_ed_droit_ubx/blob/master/ed_droit_ubx.csl). 
 
 :heavy_plus_sign:   Installez ce style dans Zotero, en utilisant l'_Alternative Installation Method_ décrite dans la [documentation Zotero](https://www.zotero.org/support/styles).
 
