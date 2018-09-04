@@ -1,12 +1,12 @@
 # Citer un ouvrage numérique
 ## Modèle pour la bibliographie
 
-Auteur \[NOM prénom\], *Titre de l’ouvrage, complément du titre* \[en ligne\], tomaison \[vol. X\], édition \[X^e^ éd.\], autre responsabilité (préface, traduction, dirigé par…) \[Nom prénom (préf., trad., dir.)\], ville de publication, éditeur, année d’édition, pagination globale, \[consulté le …\]. URL
+Auteur \[NOM prénom\], *Titre de l’ouvrage, complément du titre* \[en ligne\], tomaison \[vol. X\], édition \[X^e^ éd.\], autre responsabilité (préface, traduction, dirigé par…) \[Nom prénom (préf., trad., dir.)\], ville de publication, éditeur, année d’édition, pagination globale, \[consulté le JJ mois AAAA\]. URL
 
 ## Modèle pour les notes de bas de page
 
 Auteur \[NOM prénom\], *Titre de l’ouvrage* \[en ligne\], éditeur, année d’édition, numéro des pages
-concernées \[consulté le …\].
+concernées \[consulté le JJ mois AAAA\].
 
 ## Exemples pour la bibliographie
 
