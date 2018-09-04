@@ -26,7 +26,6 @@ COURBE Patrick et GOUTTENOIRE Adeline, *Droit de la famille* \[[en ligne](http:/
 MÉLIN-SOUCRAMANIEN Ferdinand et PACTET Pierre, *Droit constitutionnel*\[[en ligne](http://www.dalloz-bibliotheque.fr/bibliotheque/Droit_constitutionnel-38072.htm)\], Sirey, 2015, p. 18, 54 et 101-103 spéc., \[consulté le 20 janvier 2017\].
 
 ## Notes
-* En note de bas de page, il est recommandé que la mention « \[en ligne\] » soit un lien hypertexte reprenant l’URL complète.
 * Lorsque le document dispose d’un DOI, il se substitue à l’URL.
 
 ### Notes CSL
