@@ -1,7 +1,7 @@
 # Tester le style
-:inbox_tray: Téléchargez le fichier `.csl` accessible ici : [style ED droit v.0](https://github.com/fflamerie/csl_ed_droit_ubx/blob/master/ed_droit_ubx.csl). 
+:inbox_tray: Installez le style depuis dans l'entrepôt des styles Zotero à l'adresse suivante : [Université de Bordeaux - École doctorale de droit (French)](https://www.zotero.org/styles/universite-de-bordeaux-ecole-doctorale-de-droit). 
 
-:heavy_plus_sign:   Installez ce style dans Zotero, en utilisant la méthode alternative décrite dans la [documentation Zotero](https://www.zotero.org/support/fr/styles).
+:notebook_with_decorative_cover: Lisez attentivement la documentation associée au style, disponible en ligne sur Read the Docs : [consulter la documentation](https://documentation-style-csl-ed-droit-ubx.readthedocs.io).
 
 :bookmark_tabs:  Enregistrez dans votre bibliothèque locale tout ou partie des exemples de références de la [bibliothèque de groupe Zotero](https://www.zotero.org/groups/2190104/style_csl_ed_droit_bx/items), afin de vous assurer de respecter les règles de saisie des références.
 
@@ -9,7 +9,7 @@
 
 :information_source: Cela est d'autant plus vrai pour ce style, car certaines informations doivent saisies sous une forme définie dans le champ `Extra` pour être restituées, ainsi du [directeur de thèse](https://github.com/fflamerie/csl_ed_droit_ubx/blob/master/guide_csl_ed_droit_ubx.md#notes-csl-2) par exemple.
 
-# Signaler des erreurs ou soumettre des demandes d'amélioration
+# Signaler des anomalies ou soumettre des demandes d'amélioration
 
 :keyboard: Authentifiez-vous sur GitHub. [Créez votre compte GitHub](https://github.com/join?)
 
@@ -24,7 +24,7 @@ Le guide ne prévoit pas un type de document que vous citez?
 
 Utiliser [ce modèle](https://github.com/fflamerie/csl_ed_droit_ubx/issues/new?assignees=&labels=&template=demande-de-prise-en-compte-d-un-nouveau-type-de-document.md&title=%5BNOUVEAU_TYPE_DOC%5D) pour soumettre une demande d'augmentation du guide et du style.
 
-:warning::1: Il s'agit d'augmenter de façon cohérente le guide, et non d'adapter la logique des règles à un type de document particulier. Aussi convient-il par exemple de respecter l'ordre des éléments bibliographiques adopté pour les autres types de document. Les citations en note de bas de page et les entrées de la bibliographie auront ainsi toujours pour premier élément la mention de responsabilité principale.
+:warning::one: Il s'agit d'augmenter de façon cohérente le guide, et non d'adapter la logique des règles à un type de document particulier. Aussi convient-il par exemple de respecter l'ordre des éléments bibliographiques adopté pour les autres types de document. Les citations en note de bas de page et les entrées de la bibliographie auront ainsi toujours pour premier élément la mention de responsabilité principale.
 
-:warning::2: Il est indispensable de fournir un exemple en l'ajoutant à la bibliothèque de groupe Zotero.
+:warning::two: Il est indispensable de fournir un exemple en l'ajoutant à la bibliothèque de groupe Zotero.
 
