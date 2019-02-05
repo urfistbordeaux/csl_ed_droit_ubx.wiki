@@ -22,9 +22,9 @@
 # Demander la prise en compte d'un nouveau type de document
 Le guide ne prévoit pas un type de document que vous citez?
 
-Utiliser [ce modèle](https://github.com/fflamerie/csl_ed_droit_ubx/issues/new?assignees=&labels=&template=demande-de-prise-en-compte-d-un-nouveau-type-de-document.md&title=%5BNOUVEAU_TYPE_DOC%5D) pour soumettre une demande d'augmentation du guide et du style.
+Utilisez [ce modèle d'_issue_](https://github.com/fflamerie/csl_ed_droit_ubx/issues/new?assignees=&labels=&template=demande-de-prise-en-compte-d-un-nouveau-type-de-document.md&title=%5BNOUVEAU_TYPE_DOC%5D) pour soumettre une demande d'augmentation du guide et du style.
 
-:warning::one: Il s'agit d'augmenter de façon cohérente le guide, et non d'adapter la logique des règles à un type de document particulier. Aussi convient-il par exemple de respecter l'ordre des éléments bibliographiques adopté pour les autres types de document. Les citations en note de bas de page et les entrées de la bibliographie auront ainsi toujours pour premier élément la mention de responsabilité principale.
+:warning: Il s'agit d'augmenter de façon cohérente le guide, et non d'adapter la logique des règles à un type de document particulier. Aussi convient-il par exemple de respecter l'ordre des éléments bibliographiques adopté pour les autres types de document. Les citations en note de bas de page et les entrées de la bibliographie auront ainsi toujours pour premier élément la mention de responsabilité principale.
 
-:warning::two: Il est indispensable de fournir un exemple en l'ajoutant à la bibliothèque de groupe Zotero.
+:tipping_hand_man: :tipping_hand_woman: Il est indispensable de fournir un exemple correspondant au type de document, en l'ajoutant à la bibliothèque de groupe Zotero.
 
