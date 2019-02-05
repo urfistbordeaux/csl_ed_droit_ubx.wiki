@@ -18,3 +18,13 @@
 :book: Dans la mesure du possible et si applicable, associez un exemple de la bibliothèque de groupe Zotero au signalement, en indiquant l'URL de cet item, par exemple : <https://www.zotero.org/groups/2190104/items/47NCZPCL>. Zutilo permet de copier rapidement un lien de ce type à partir de votre bibliothèque locale, voir [instructions ici](https://github.com/fflamerie/zotero_collaborative/blob/master/2017_11_21_zotero_urfist_bx.md#membre-de-votre-groupe).
  
 :tipping_hand_man: :tipping_hand_woman:  Si l'exemple n'existe pas dans la bibliothèque de groupe Zotero, ajoutez-le en lui associant le marqueur **exemple_utilisateur**, afin de le distinguer des exemples du guide. Ajouter des exemples à la bibliothèque implique que vous soyez membre du groupe : pour demander à rejoindre le groupe Zotero, [authentifiez-vous avec votre compte Zotero](https://www.zotero.org/user/login/), puis [cliquez ici](https://www.zotero.org/groups/2190104/style_csl_ed_droit_bx?). 
+
+# Demander la prise en compte d'un nouveau type de document
+Le guide ne prévoit pas un type de document que vous citez?
+
+Utiliser [ce modèle](https://github.com/fflamerie/csl_ed_droit_ubx/issues/new?assignees=&labels=&template=demande-de-prise-en-compte-d-un-nouveau-type-de-document.md&title=%5BNOUVEAU_TYPE_DOC%5D) pour soumettre une demande d'augmentation du guide et du style.
+
+:warning::1: Il s'agit d'augmenter de façon cohérente le guide, et non d'adapter la logique des règles à un type de document particulier. Aussi convient-il par exemple de respecter l'ordre des éléments bibliographiques adopté pour les autres types de document. Les citations en note de bas de page et les entrées de la bibliographie auront ainsi toujours pour premier élément la mention de responsabilité principale.
+
+:warning::2: Il est indispensable de fournir un exemple en l'ajoutant à la bibliothèque de groupe Zotero.
+
