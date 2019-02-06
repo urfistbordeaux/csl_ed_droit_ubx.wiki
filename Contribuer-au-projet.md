@@ -3,13 +3,13 @@
 
 :notebook_with_decorative_cover: Lisez attentivement la documentation associée au style, disponible en ligne sur Read the Docs : [consulter la documentation](https://documentation-style-csl-ed-droit-ubx.readthedocs.io).
 
-:bookmark_tabs:  Enregistrez dans votre bibliothèque locale tout ou partie des exemples de références de la [bibliothèque de groupe Zotero](https://www.zotero.org/groups/2190104/style_csl_ed_droit_bx/items), afin de vous assurer de respecter les règles de saisie des références.
+:book: Enregistrez dans votre bibliothèque locale tout ou partie des exemples de références de la [bibliothèque de groupe Zotero](https://www.zotero.org/groups/2190104/style_csl_ed_droit_bx/items), afin de vous assurer de respecter les règles de saisie des références.
 
 :zap: Les données bibliographiques doivent être complètes et correctement saisies pour que le style produise des citations et une bibliographie conformes au résultat attendu : **avant de signaler un problème, assurez-vous que l'erreur ne provient pas de la qualité de vos données bibliographiques**.
 
 :information_source: Cela est d'autant plus vrai pour ce style, car certaines informations doivent saisies sous une forme définie dans le champ `Extra` pour être restituées, ainsi du [directeur de thèse](https://github.com/fflamerie/csl_ed_droit_ubx/blob/master/guide_csl_ed_droit_ubx.md#notes-csl-2) par exemple.
 
-# Signaler des anomalies ou soumettre des demandes d'amélioration
+# Signaler des anomalies 
 
 :keyboard: Authentifiez-vous sur GitHub. [Créez votre compte GitHub](https://github.com/join?)
 
@@ -20,7 +20,7 @@
 :tipping_hand_man: :tipping_hand_woman:  Si l'exemple n'existe pas dans la bibliothèque de groupe Zotero, ajoutez-le en lui associant le marqueur **exemple_utilisateur**, afin de le distinguer des exemples du guide. Ajouter des exemples à la bibliothèque implique que vous soyez membre du groupe : pour demander à rejoindre le groupe Zotero, [authentifiez-vous avec votre compte Zotero](https://www.zotero.org/user/login/), puis [cliquez ici](https://www.zotero.org/groups/2190104/style_csl_ed_droit_bx?). 
 
 # Demander la prise en compte d'un nouveau type de document
-Le guide ne prévoit pas un type de document que vous citez?
+:bookmark_tabs: Le guide ne prévoit pas un type de document que vous citez?
 
 Utilisez [ce modèle d'_issue_](https://github.com/fflamerie/csl_ed_droit_ubx/issues/new?assignees=&labels=&template=demande-de-prise-en-compte-d-un-nouveau-type-de-document.md&title=%5BNOUVEAU_TYPE_DOC%5D) pour soumettre une demande d'augmentation du guide et du style.
 
